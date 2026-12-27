@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="favRingClip">
+      <circle cx="50" cy="58" r="35"/>
+    </clipPath>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="#181a1d"/>
+  <!-- Soft Badge Circle Behind -->
+  <circle cx="50" cy="58" r="35" fill="#f27428" fill-opacity="0.18"/>
+  <!-- Lower Body / Shoulders Clipped Cleanly Inside the Circle -->
+  <g clip-path="url(#favRingClip)">
+    <path d="M22 96 C25 77, 38 72, 50 72 C62 72, 75 77, 78 96 Z" fill="#f27428" stroke="#1e1a18" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M38 75 L44.5 89 L50 85 L55.5 89 L62 75 Z" fill="#fff8f0" stroke="#1e1a18" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <!-- Crisp Badge Circle Rim -->
+  <circle cx="50" cy="58" r="35" fill="none" stroke="#f27428" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Bold-Outlined Pointed Fox Ears (Popping Freely Outside the Circle!) -->
+  <path d="M24 48 L21 15 C21 12.5, 24.5 11.5, 26.5 13.5 L45 31 Z" fill="#f27428" stroke="#1e1a18" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M21 15 C21 12.5, 24.5 11.5, 26.5 13.5 L32 19 C28 20, 24.5 22, 22.3 25.5 Z" fill="#231e1c"/>
+  <path d="M27.5 42 L26 22 L39 33.5 Z" fill="#ffe7cc"/>
+  <path d="M76 48 L79 15 C79 12.5, 75.5 11.5, 73.5 13.5 L55 31 Z" fill="#f27428" stroke="#1e1a18" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M79 15 C79 12.5, 75.5 11.5, 73.5 13.5 L68 19 C72 20, 75.5 22, 77.7 25.5 Z" fill="#231e1c"/>
+  <path d="M72.5 42 L74 22 L61 33.5 Z" fill="#ffe7cc"/>
+  <!-- Cartoon Fox Head with Cheek Tufts -->
+  <path d="M50 28 C66 28, 77 37, 79 51 L84 56 L79 60 C74 71, 63 77, 50 78 C37 77, 26 71, 21 60 L16 56 L21 51 C23 37, 34 28, 50 28 Z" fill="#f27428" stroke="#1e1a18" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Classic White Cartoon Fox Cheeks & Muzzle -->
+  <path d="M21.5 60 C29 53, 38 54, 45 60 L50 64 L55 60 C62 54, 71 53, 78.5 60 C73 70, 62 76.5, 50 77.5 C38 76.5, 27 70, 21.5 60 Z" fill="#fff8f0"/>
+  <path d="M21 60 C26 71, 37 77, 50 78 C63 77, 74 71, 79 60" fill="none" stroke="#1e1a18" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cute Cartoon Cheeks -->
+  <ellipse cx="30" cy="62" rx="4.6" ry="2.8" fill="#ff9ebb" opacity="0.58"/>
+  <ellipse cx="70" cy="62" rx="4.6" ry="2.8" fill="#ff9ebb" opacity="0.58"/>
+  <!-- Crisp Cartoon Eyes -->
+  <circle cx="39" cy="53" r="4.9" fill="#182026"/>
+  <circle cx="61" cy="53" r="4.9" fill="#182026"/>
+  <circle cx="40.6" cy="51.3" r="1.8" fill="#ffffff"/>
+  <circle cx="62.6" cy="51.3" r="1.8" fill="#ffffff"/>
+  <!-- Dark Fox Nose + Cartoon Smile -->
+  <path d="M45.5 61.5 C45.5 59.2, 54.5 59.2, 54.5 61.5 C54.5 64.2, 51.8 66.2, 50 66.2 C48.2 66.2, 45.5 64.2, 45.5 61.5 Z" fill="#182026"/>
+  <ellipse cx="48.8" cy="61" rx="1.5" ry="0.7" fill="#ffffff" opacity="0.55"/>
+  <path d="M44 68.5 Q50 73.5 56 68.5" stroke="#182026" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
